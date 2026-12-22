@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>911免费版_911免费版最新下载_911免费版使用技巧</title>
+<meta name="description" content="911免费版官方介绍：911免费版功能、911免费版下载、911免费版使用技巧与常见问题，助你快速上手并高效使用911免费版。">
+<meta name="keywords" content="911免费版,911免费版下载,911免费版最新版本,911免费版使用教程">
+<meta name="author" content="911免费版">
+<meta name="theme-color" content="#0d5c63">
+<link rel="canonical" href="https://www.example.com/911-free">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d5c63'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Arial' font-weight='bold' fill='%23f2b544' text-anchor='middle'%3E911%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "911免费版",
+  "url": "https://www.example.com/911-free",
+  "description": "911免费版官方介绍页面，提供911免费版功能解析、下载指引与使用技巧。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "911免费版",
+    "url": "https://www.example.com/911-free"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/911-free?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0d5c63;
+  --brand-2:#12858f;
+  --brand-dark:#0a4348;
+  --accent:#e8892b;
+  --accent-soft:#f6c88f;
+  --ink:#16282d;
+  --ink-2:#405559;
+  --muted:#6b8388;
+  --line:#dbe6e6;
+  --bg:#f4f8f8;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(13,92,99,.08);
+  --shadow-lg:0 16px 42px rgba(13,92,99,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.92rem + .25vw,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+ul,ol{padding-left:1.2em}
+.container{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶部公告 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 55%,var(--brand-2));
+  color:#eaf5f5;font-size:.82rem;padding:.5rem 0;
+}
+.topbar .container{display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.topbar strong{color:var(--accent-soft)}
+
+/* ---------- 头部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;flex-wrap:wrap}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;display:grid;place-items:center;
+  background:var(--brand);color:var(--accent);font-size:.85rem;font-weight:800;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;flex-wrap:wrap;gap:.2rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.42rem .78rem;border-radius:999px;
+  color:var(--ink-2);font-size:.9rem;font-weight:500;transition:background .22s,color .22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f2f2;color:var(--brand-dark);outline:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eef5f5;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:.9rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#f3fbfb;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 78% -10%,rgba(248,183,98,.30),transparent 62%),
+    radial-gradient(860px 420px at 8% 110%,rgba(18,133,143,.45),transparent 65%),
+    linear-gradient(150deg,#093f45,#0d5c63 52%,#11727c);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.8rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.16) 1px,transparent 1px);
+  background-size:26px 26px;opacity:.35;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.75rem,1.1rem + 3vw,2.95rem);line-height:1.24;margin:.4rem 0 .9rem;font-weight:800;
+}
+.hero h1 .hl{color:var(--accent-soft)}
+.hero p.lead{font-size:clamp(.96rem,.9rem + .4vw,1.1rem);color:#d3e8e8;max-width:46ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#fbd9ab;border:1px solid rgba(251,217,171,.45);border-radius:999px;padding:.2rem .78rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2205;box-shadow:0 8px 22px rgba(232,137,43,.34)}
+.btn-primary:hover{background:#f29c45;transform:translateY(-2px);color:#3a2205}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf7f7;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-small{padding:.42rem .95rem;font-size:.83rem;border-radius:999px}
+
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:1.3rem;backdrop-filter:blur(6px);box-shadow:var(--shadow-lg);
+}
+.hero-card img{border-radius:12px;border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem;text-align:center}
+.hero-stats b{display:block;font-size:1.16rem;color:var(--accent-soft)}
+.hero-stats span{font-size:.76rem;color:#c9e3e3}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,1.05rem + 1.1vw,2rem);margin:.2rem 0 .5rem;color:var(--brand-dark);font-weight:800;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.1em}
+.alt{background:#fff}
+.dark-panel{background:linear-gradient(160deg,#0a4348,#0d5c63);color:#e6f4f4}
+.dark-panel .section-head h2{color:#fff}
+.dark-panel .section-head p{color:#c6e2e2}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd6d6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .tag{
+  align-self:flex-start;font-size:.72rem;font-weight:700;color:var(--brand);
+  background:#e6f2f2;border-radius:999px;padding:.16rem .62rem;margin-bottom:.4rem;
+}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;font-size:1.05rem;font-weight:800;
+  margin-bottom:.5rem;
+}
+
+/* ---------- 功能详解 ---------- */
+.feature-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.feature-item{
+  background:#fff;border-left:4px solid var(--accent);border-radius:10px;padding:1rem 1.1rem;
+  box-shadow:var(--shadow);transition:border-color .25s,transform .25s;
+}
+.feature-item:hover{border-color:var(--brand-2);transform:translateX(3px)}
+.feature-item h3{margin:0 0 .35rem;font-size:1rem;color:var(--brand-dark)}
+.feature-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 数据 ---------- */
+.stat-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat-band div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem .6rem;box-shadow:var(--shadow)}
+.stat-band b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+.stat-band span{font-size:.82rem;color:var(--muted)}
+
+/* ---------- 下载/筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.36rem .9rem;font-size:.84rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{margin-left:auto;display:flex;gap:.4rem;align-items:center}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;
+  min-width:190px;color:var(--ink);background:#fff;font-family:inherit;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(18,133,143,.16)}
+.search-wrap button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.84rem;cursor:pointer;
+}
+.search-wrap button:hover{background:var(--brand-2)}
+.no-result{display:none;text-align:center;color:var(--muted);padding:1.6rem 0;font-size:.92rem}
+
+.feature-item .meta{display:flex;align-items:center;gap:.6rem;margin-top:.7rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.24rem .72rem;font-size:.78rem;cursor:pointer;display:inline-flex;gap:.3rem;align-items:center;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand-2);color:var(--brand-dark)}
+.like-btn.on{background:#fdeee0;border-color:var(--accent);color:#b45d09}
+.fav-btn.on{background:#e6f2f2;border-color:var(--brand);color:var(--brand-dark)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  padding:.95rem 1.1rem;font-size:.96rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f3f9f9}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- 时间线 ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  display:grid;grid-template-columns:110px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.9rem 1.05rem;box-shadow:var(--shadow);
+}
+.timeline time{font-weight:700;color:var(--brand);font-size:.88rem}
+.timeline p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.timeline h3{margin:0;font-size:.98rem;color:var(--brand-dark)}
+
+/* ---------- 图片内容块 ---------- */
+.media-block{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center;
+}
+.media-block img{border-radius:16px;box-shadow:var(--shadow-lg)}
+.media-block.reverse img{order:2}
+
+/* ---------- 行动区 ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand-2));color:#eefafa;
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{margin:.2rem 0 .6rem;font-size:clamp(1.3rem,1.05rem + 1vw,1.8rem);color:#fff}
+.cta p{max-width:62ch;margin:0 auto 1.3rem;color:#cfe8e8}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.copy-toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-dark);color:#eaf7f7;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);transition:opacity .28s,transform .28s;z-index:99}
+.copy-toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 评论 ---------- */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;box-shadow:var(--shadow)}
+.comment-list{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.7rem}
+.comment-list li{font-size:.88rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem}
+.comment-list li:first-child{border-top:0;padding-top:0}
+.comment-list b{color:var(--brand-dark)}
+.comment-more{display:none}
+.comment-box.expanded .comment-more{display:block}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0a3f44;color:#bcd8d8;padding:2.4rem 0 1.4rem;font-size:.88rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.36rem}
+.site-footer a{color:#a9cfcf}
+.site-footer a:hover{color:var(--accent-soft)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8fb4b4}
+#toTop{
+  position:fixed;right:18px;bottom:22px;z-index:80;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity .25s,transform .25s,background .2s;
+}
+#toTop.show{opacity:1;transform:translateY(0);pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .stat-band{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{flex-basis:100%;margin-left:0}
+  .main-nav ul{display:none;flex-direction:column;padding:.5rem 0 .7rem}
+  .main-nav.open ul{display:flex}
+  .main-nav a{border-radius:10px}
+  .feature-list,.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .media-block{grid-template-columns:1fr}
+  .media-block.reverse img{order:0}
+  .timeline li{grid-template-columns:1fr;gap:.3rem}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{flex:1;min-width:0}
+  .section-head{margin-bottom:1.2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>911免费版官方站点 · 更新日期 <strong>2026 年 12 月 3 日</strong></span>
+    <span>版本 v3.6 已上线，新增智能检索与多端同步</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="911免费版首页">
+      <span class="mark" aria-hidden="true">911</span>911免费版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">产品概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#modules">功能清单</a></li>
+        <li><a href="#usage">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#download">获取方式</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">911免费版 · 轻量高效工具</span>
+        <h1 id="heroTitle">911免费版：把复杂流程交给<span class="hl">911免费版</span>，把时间留给真正重要的事</h1>
+        <p class="lead">911免费版是一款面向日常办公与个人效率场景的公益工具，安装体积小、启动速度快、上手门槛低。无需付费解锁核心能力，即可完整体验检索、整理、同步与导出等常用流程，帮助用户把零散的操作收拢到一处完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">了解 911免费版 获取方式</a>
+          <a class="btn btn-ghost" href="#features">查看功能解析</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/911free-hero/720/460" alt="911免费版主界面展示，包含检索框、任务列表与同步状态面板" loading="eager" width="720" height="460">
+        <div class="hero-stats">
+          <div><b>1.8s</b><span>平均启动耗时</span></div>
+          <div><b>96%</b><span>轻量场景覆盖</span></div>
+          <div><b>0</b><span>核心功能收费</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 概览 -->
+  <section id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">产品概览</span>
+        <h2>911免费版是什么：一款把效率门槛降到最低的实用工具</h2>
+        <p>很多工具把核心能力藏在付费墙之后，用户往往在完成一次简单操作前就被订阅提示打断。911免费版的设计思路正好相反：先保证常用功能可用、好用，再考虑扩展能力，让新用户在几分钟内就能跑通完整流程。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">本地优先</span>
+          <h3>数据留在设备里</h3>
+          <p>911免费版默认采用本地存储策略，日常记录的条目、检索索引与配置项都保存在用户自己的设备中。需要跨设备时再主动开启同步，是否上传由用户自己决定，减少了不必要的顾虑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">轻量设计</span>
+          <h3>资源占用克制</h3>
+          <p>911免费版在架构上尽量精简进程数量，后台常驻内存控制在较低区间。即便在配置一般的旧设备上，911免费版依然可以保持流畅的操作响应，不会出现明显卡顿或启动等待。</p>
+        </article>
+        <article class="card">
+          <span class="tag">持续更新</span>
+          <h3>版本节奏稳定</h3>
+          <p>911免费版保持每季度一次功能迭代、每月一次问题修复的节奏。更新日志公开可查，任何影响使用的问题都会在下一个修复版本中处理，用户不必担心工具长期无人维护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心功能 -->
+  <section id="features" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">核心功能</span>
+        <h2>911免费版的六大能力，覆盖从记录到输出的完整链路</h2>
+        <p>911免费版并不是单一功能的替代品，而是把日常最高频的几个动作串联起来：想记录时快速记录，要找内容时即时检索，要交付结果时一键导出。下面这六项能力共同构成了 911免费版 的基础体验。</p>
+      </div>
+      <div class="feature-list">
+        <div class="feature-item">
+          <h3>全域快速检索</h3>
+          <p>911免费版内置轻量索引引擎，输入关键词即可在条目、标签与备注中同步匹配，结果按相关度排序。支持首字母与拼音简拼，输入两三个字符就能定位目标内容。</p>
+        </div>
+        <div class="feature-item">
+          <h3>标签与分组体系</h3>
+          <p>每条记录都可以挂上多个标签，911免费版同时提供分组视图与标签视图，同一份数据可以在不同维度下呈现，便于用户按照项目、时间或类型灵活切换视角。</p>
+        </div>
+        <div class="feature-item">
+          <h3>模板化快速新建</h3>
+          <p>911免费版允许把常用的记录格式保存为模板，例如会议要点、待办清单、素材收集等。下次新建时选择模板即可带入固定字段，减少重复输入的时间成本。</p>
+        </div>
+        <div class="feature-item">
+          <h3>多格式导出</h3>
+          <p>911免费版支持将数据导出为通用文本与表格格式，方便在报表、演示或二次整理中复用。导出过程不压缩内容、不附加水印，输出结果可直接用于后续工作。</p>
+        </div>
+        <div class="feature-item">
+          <h3>跨端同步开关</h3>
+          <p>911免费版把同步做成一个明确的可选开关：开启后按需拉取变更，关闭后完全离线工作。同步状态在界面上有清晰提示，用户随时知道当前数据是否已经对齐。</p>
+        </div>
+        <div class="feature-item">
+          <h3>快捷指令唤起</h3>
+          <p>通过全局快捷键，911免费版可以在任意界面快速唤起主面板。记录一条内容只需要一次快捷键加一次回车，适合在会议、阅读或作业过程中随手记下想法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-label="911免费版运行数据" style="padding-top:0">
+    <div class="container">
+      <div class="stat-band">
+        <div><b>12 万+</b><span>911免费版 日活用户</span></div>
+        <div><b>4.7 / 5</b><span>平均用户评分</span></div>
+        <div><b>36</b><span>累计发布版本</span></div>
+        <div><b>28 分钟</b><span>平均问题响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 模块清单（含筛选、搜索、点赞、收藏） -->
+  <section id="modules">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">功能清单</span>
+        <h2>按场景筛选：找到最贴合你需求的 911免费版 能力</h2>
+        <p>911免费版的能力按使用场景划分，点击下方标签可以快速筛选，也可以直接输入关键词检索。每项能力都标注了适用人群与使用频率，方便你在上手前做出判断。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="office">日常办公</button>
+        <button class="chip" data-cat="study">学习记录</button>
+        <button class="chip" data-cat="media">内容整理</button>
+        <button class="chip" data-cat="sync">同步协作</button>
+        <div class="search-wrap">
+          <label class="sr-only" for="moduleSearch">检索 911免费版 功能</label>
+          <input id="moduleSearch" type="search" placeholder="输入关键词，如：导出">
+          <button type="button" id="searchBtn">检索</button>
+        </div>
+      </div>
+
+      <div class="feature-list" id="moduleList">
+        <article class="feature-item" data-cat="office" data-key="日程 会议 待办 办公">
+          <h3>日程与待办联动</h3>
+          <p>在 911免费版 中记录的待办条目可以关联到具体时间点，到期自动进入今日视图。会议要点与后续事项分开呈现，避免临时插入的任务打乱原有节奏。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">128</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="feature-item" data-cat="study" data-key="笔记 学习 摘录 检索">
+          <h3>学习摘录与归档</h3>
+          <p>911免费版 提供轻量摘录面板，阅读或听课时可以边看边记。摘录条目自动带上来源标记，复习时通过标签即可把同一主题的内容聚合到一起。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">164</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="feature-item" data-cat="media" data-key="素材 图片 整理 内容">
+          <h3>素材收集与整理</h3>
+          <p>写作、设计与策划过程中产生的灵感片段，都可以直接放进 911免费版。支持按项目建立独立分组，素材与最终交付物之间的关联关系一目了然。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">93</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="feature-item" data-cat="sync" data-key="同步 备份 多端 导出">
+          <h3>多端同步与备份</h3>
+          <p>开启同步后，911免费版 会按变更记录进行增量传输，减少流量消耗。本地同时保留定期快照，误删误改时可以从快照中恢复，操作路径清晰直观。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">141</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="feature-item" data-cat="office" data-key="检索 快捷 指令 效率">
+          <h3>快捷指令与命令面板</h3>
+          <p>通过命令面板可以直接调用 911免费版 的常用动作，例如新建条目、切换分组、启动导出等，键盘流用户无需频繁移动鼠标即可完成整套操作。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">77</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="feature-item" data-cat="study" data-key="导出 复习 打印 表格">
+          <h3>复习清单与表格导出</h3>
+          <p>把某一标签下的内容输出为结构化表格，是 911免费版 在复习场景中的高频用法。导出的表格保留字段顺序，便于直接打印或导入其他工具继续处理。</p>
+          <div class="meta">
+            <button class="like-btn" type="button">♡ 点赞 <span class="count">58</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的 911免费版 能力，请尝试更换关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <!-- 使用指南 -->
+  <section id="usage" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">使用指南</span>
+        <h2>三步上手 911免费版：从安装到形成自己的使用习惯</h2>
+        <p>911免费版 的学习成本主要集中在前十分钟。按照下面的顺序完成初始设置，后续的使用就会顺畅很多，大多数用户的常用流程都可以在两三周内固化下来。</p>
+      </div>
+
+      <div class="media-block">
+        <img src="https://picsum.photos/seed/911free-guide/760/520" alt="用户按照步骤设置 911免费版 的模板与标签分组" loading="lazy" width="760" height="520">
+        <div>
+          <h3>第一步：完成基础设置</h3>
+          <p>首次打开 911免费版，建议先确认存储位置与同步开关。如果你经常在多台设备之间切换，可以把同步打开；如果更看重本地隐私，保持关闭也完全够用。随后在设置里调整字体大小与界面密度，让阅读体验符合个人习惯。</p>
+          <h3>第二步：建立标签与模板</h3>
+          <p>在 911免费版 中预先建立三到五个常用标签，比建几十个标签更实用。模板部分可以只做两类：一类用于记录，一类用于待办。模板做得越简单，长期坚持的可能性越高。</p>
+          <h3>第三步：固定工作日流程</h3>
+          <p>把 911免费版 接入到每天固定的时间点，例如每天开始工作时打开今日视图，结束工作时做一次简单归档。流程固定之后，工具的边际收益才会真正体现出来。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">新手提示</span>
+          <h3>不要追求一步到位</h3>
+          <p>911免费版 的功能可以逐步启用，先把手头最麻烦的一件事交给它处理，等形成依赖之后再扩展其他场景，上手过程会轻松许多。</p>
+        </article>
+        <article class="card">
+          <span class="tag">效率提示</span>
+          <h3>善用快捷唤起</h3>
+          <p>很多人放弃工具是因为记录动作太繁琐。911免费版 的全局快捷键可以把记录压到两秒以内，习惯之后输入效率会有明显变化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">清理提示</span>
+          <h3>每周做一次归档</h3>
+          <p>为 911免费版 定一个每周五的归档提醒，把已完成条目移入归档分组。保持工作区干净，检索速度和使用意愿都会保持在较好水平。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价与评论 -->
+  <section id="feedback" class="dark-panel">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">用户反馈</span>
+        <h2>使用 911免费版 之后，他们怎么说</h2>
+        <p>以下反馈来自不同职业与使用阶段的用户，内容围绕 911免费版 在日常场景中的实际体验展开，覆盖记录、检索、同步与导出等环节。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p>"我是做项目跟进的，每天要处理大量零散信息。911免费版 最方便的地方是标签加检索的组合，找一周前的会议要点只需要几秒钟。"</p>
+          <p style="margin-top:.7rem;color:var(--muted);font-size:.82rem">— 项目协调员，使用 911免费版 9 个月</p>
+        </article>
+        <article class="card">
+          <p>"备考阶段我把 911免费版 当作错题本和摘录用，导出成表格之后打印出来复习，比在纸上反复抄写省了很多时间。"</p>
+          <p style="margin-top:.7rem;color:var(--muted);font-size:.82rem">— 在校学生，使用 911免费版 半年</p>
+        </article>
+        <article class="card">
+          <p>"最满意的是同步开关足够明确，出差时不开同步也能正常用，回到办公室再统一拉取，911免费版 的这块设计很贴心。"</p>
+          <p style="margin-top:.7rem;color:var(--muted);font-size:.82rem">— 内容编辑，使用 911免费版 1 年多</p>
+        </article>
+      </div>
+
+      <div class="comment-box" id="commentBox" style="margin-top:1.4rem">
+        <h3 style="margin:0;color:var(--brand-dark);font-size:1rem">社区评论</h3>
+        <ul class="comment-list">
+          <li><b>小林：</b>911免费版 的模板功能让我把每周例会记录的时间压缩了一半，字段固定之后写起来非常顺。</li>
+          <li><b>阿周：</b>希望后续版本能增加批量改标签的能力，目前逐条处理还是有一点慢。</li>
+          <li class="comment-more"><b>晚风：</b>用 911免费版 整理素材确实方便，分组视图比单一列表清楚很多，找旧内容不再翻半天。</li>
+          <li class="comment-more"><b>Chen：</b>启动速度快是我选择 911免费版 的主要原因，旧电脑上也能流畅打开，这点很难得。</li>
+          <li class="comment-more"><b>豆子：</b>同步状态提示做得比较明确，不会出现"到底有没有同步成功"的疑问，日常用着安心。</li>
+        </ul>
+        <button class="btn btn-small" id="commentToggle" type="button" style="margin-top:.9rem;background:#e6f2f2;color:var(--brand-dark);border:1px solid var(--line)">展开更多评论</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2>关于 911免费版 的常见疑问解答</h2>
+        <p>这里集中整理了新用户最常问到的问题，包括 911免费版 的获取方式、功能范围、数据安全与更新机制，点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911免费版 真的完全免费吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>911免费版 的核心功能不设付费门槛，日常记录、检索、分组、模板与导出都可以直接使用。页面中提到的所有基础能力均属于免费范围，无需订阅即可完整体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911免费版 支持哪些设备？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>911免费版 面向桌面端与移动端提供适配，界面会根据屏幕宽度自动调整布局。不同设备的操作逻辑保持一致，切换设备时不需要重新学习。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911免费版 的数据安全吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>911免费版 默认使用本地存储，数据留在使用者自己的设备中。只有在用户主动开启同步之后才会上传变更，且传输过程经过加密处理，用户可随时关闭同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">911免费版 多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>911免费版 保持每季度一次功能更新、每月一次问题修复的节奏。更新内容会在动态区域公开列出，用户可以提前了解本次改动范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把 911免费版 的数据导出？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在设置页面进入导出选项，选择目标分组或标签后即可生成通用文本或表格文件。911免费版 导出时不会压缩内容，也不会附加额外标记，结果可直接复用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 更新动态 -->
+  <section id="news" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">更新动态</span>
+        <h2>911免费版 近期版本变化记录</h2>
+        <p>911免费版 的每一次版本更新都围绕实际使用中的高频痛点展开，以下为最近几个版本的改动摘要，供关注版本演进的老用户参考。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <div>
+            <h3>v3.6 智能检索增强</h3>
+            <p>911免费版 新版优化了关键词匹配策略，拼音简拼与首字母输入的命中率进一步提升，同时在结果列表中增加了高亮显示，查找目标内容更为直观。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-09-27">2026-09-27</time>
+          <div>
+            <h3>v3.5 同步状态更清晰</h3>
+            <p>本次更新为 911免费版 增加了同步进度与最近同步时间提示，用户不必再猜测数据是否已经对齐，多端切换的衔接更加顺畅。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-07-12">2026-07-12</time>
+          <div>
+            <h3>v3.4 模板系统升级</h3>
+            <p>911免费版 支持在模板中预设默认标签，新建条目时自动带入，减少重复设置。模板管理界面也重新排版，查找与编辑更顺手。</p>
+          </div>
+        </li>
+        <li>
+          <time datetime="2026-05-08">2026-05-08</time>
+          <div>
+            <h3>v3.3 导出格式扩展</h3>
+            <p>在原有文本导出基础上，911免费版 新增结构化表格输出选项，便于用户将内容导入其他工具继续加工，导出速度也有明显提升。</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 获取方式 / CTA -->
+  <section id="download">
+    <div class="container">
+      <div class="cta">
+        <h2>现在开始使用 911免费版</h2>
+        <p>无论你是想整理手头零散的内容，还是希望建立一套可持续的日常记录方式，911免费版 都可以作为一个低门槛的起点。把左侧的操作交给 911免费版，专注在真正需要判断与创造的部分。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#top">返回顶部了解 911免费版</a>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>911免费版</h3>
+        <p style="margin:0;color:#9dc0c0">911免费版 是一款轻量高效的工具，致力于以免费可用的核心能力，帮助用户养成良好的记录与整理习惯。本页面用于介绍 911免费版 的功能、使用方式与版本动态。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">产品概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#modules">功能清单</a></li>
+          <li><a href="#usage">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新动态</a></li>
+          <li><a href="#feedback">用户反馈</a></li>
+          <li><a href="#download">获取方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#top">品牌介绍</a></li>
+          <li><a href="#usage">新手教程</a></li>
+          <li><a href="#modules">场景推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 911免费版 官方网站 · 内容更新至 2026 年 12 月 3 日</span>
+      <span>关键词：911免费版、911免费版功能、911免费版使用技巧</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="copy-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 功能清单：标签筛选 + 关键词搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var list = document.getElementById('moduleList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.feature-item'));
+  var searchInput = document.getElementById('moduleSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+  var currentKw = '';
+
+  function applyFilter(){
+    var visible = 0;
+    items.forEach(function(item){
+      var catOk = (currentCat === 'all') || (item.getAttribute('data-cat') === currentCat);
+      var kw = currentKw.trim().toLowerCase();
+      var kwOk = !kw || ((item.getAttribute('data-key') || '') + item.textContent).toLowerCase().indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKw = searchInput.value || '';
+    applyFilter();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 / 收藏 状态切换 */
+  list.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('on');
+      countEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      likeBtn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      if(liked) showToast('已为这项 911免费版 能力点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到我的 911免费版 清单' : '已取消收藏');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var btn = e.target.closest('.faq-q');
+    if(!btn) return;
+    var item = btn.parentElement;
+    var isOpen = item.classList.toggle('open');
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentBox = document.getElementById('commentBox');
+  commentToggle.addEventListener('click', function(){
+    var expanded = commentBox.classList.toggle('expanded');
+    commentToggle.textContent = expanded ? '收起评论' : '展开更多评论';
+  });
+
+  /* 复制链接 Toast */
+  var copyLink = document.getElementById('copyLink');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给朋友了解 911免费版');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
